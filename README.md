@@ -20,6 +20,20 @@
 
 ---
 
+# 🎓 Free Course: Cyber Security Interview Questions (2026)
+
+<div align="center">
+
+**145 interview questions with answers + a free 15-part video course, from beginner to cloud pentesting and a real Kali Linux project.**
+
+[![Question Bank](https://img.shields.io/badge/📘_145_Interview_Q%26A-7C3AED?style=for-the-badge)](https://github.com/cybermukesh/cyber-security-interview-questions)
+[![YouTube Course](https://img.shields.io/badge/▶_Watch_Free_Course-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLEKdJAcYM9vg)
+[![All Links](https://img.shields.io/badge/🔗_links.cybermukesh.com-0f172a?style=for-the-badge)](https://links.cybermukesh.com)
+
+</div>
+
+---
+
 # 💫 About Me
 
 <div align="center">
