@@ -20,17 +20,20 @@
 
 ---
 
-# 🎓 Free Course: Cyber Security Interview Questions (2026)
+## Cyber Security Interview Questions (Free)
 
-<div align="center">
+197 interview questions with answers, organised by career track, plus a free 15-part video course.
 
-**145 interview questions with answers + a free 15-part video course, from beginner to cloud pentesting and a real Kali Linux project.**
+| Track | Repository |
+|---|---|
+| Index of all tracks | [cyber-security-interview-questions](https://github.com/cybermukesh/cyber-security-interview-questions) |
+| Security Fundamentals | [security-fundamentals-interview-questions](https://github.com/cybermukesh/security-fundamentals-interview-questions) |
+| Penetration Testing | [penetration-testing-interview-questions](https://github.com/cybermukesh/penetration-testing-interview-questions) |
+| SOC Analyst | [soc-analyst-interview-questions](https://github.com/cybermukesh/soc-analyst-interview-questions) |
+| Cloud Security | [cloud-security-interview-questions](https://github.com/cybermukesh/cloud-security-interview-questions) |
+| AI Security | [ai-security-interview-questions](https://github.com/cybermukesh/ai-security-interview-questions) |
 
-[![Question Bank](https://img.shields.io/badge/📘_145_Interview_Q%26A-7C3AED?style=for-the-badge)](https://github.com/cybermukesh/cyber-security-interview-questions)
-[![YouTube Course](https://img.shields.io/badge/▶_Watch_Free_Course-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/playlist?list=PLEKdJAcYM9vg)
-[![All Links](https://img.shields.io/badge/🔗_links.cybermukesh.com-0f172a?style=for-the-badge)](https://links.cybermukesh.com)
-
-</div>
+Video course: [YouTube playlist](https://www.youtube.com/playlist?list=PLEKdJAcYM9vg) · Official links: [links.cybermukesh.com](https://links.cybermukesh.com)
 
 ---
 
